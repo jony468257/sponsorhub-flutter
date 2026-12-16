@@ -1,0 +1,12 @@
+name: sponsorhub_ads_example
+description: Example Flutter app using sponsorhub_ads.
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sponsorhub_ads:
+    path: ../
